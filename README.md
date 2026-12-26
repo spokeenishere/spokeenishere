@@ -3,6 +3,10 @@
   <img src="https://cdn.phototourl.com/anon/2026-12-26-cd90610a-cd86-46cc-b7a1-b440a78b579c.png" width="300">
 </p>
 
+<p align="center">
+  <img src="https://imagepaste.org/v/tb9q3ufm.gif" width="300">
+</p>
+
 <!--
 **spokeenishere/spokeenishere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
