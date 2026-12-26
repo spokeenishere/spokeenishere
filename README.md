@@ -1,6 +1,6 @@
 ## 
 <p align="center">
-  <img src="https://kommodo.ai/i/XAFna97HJmUCWHpPwxiT" width="300">
+  <img src="https://cdn.phototourl.com/anon/2026-12-26-cd90610a-cd86-46cc-b7a1-b440a78b579c.png" width="300">
 </p>
 
 <!--
