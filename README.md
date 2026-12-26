@@ -1,4 +1,7 @@
 ## 
+<p align="center">
+  <img src="https://cdn.phototourl.com/anon/2026-12-26-f72b1207-a041-40b6-bf72-16af2937f7a2.png" width="200">
+</p>
 <img src="https://cdn.phototourl.com/anon/2026-12-26-52695398-2e08-418f-af5a-2b13af2db40c.gif" width="150">
 <p align="center">
   <img src="https://img.shields.io/badge/NULL_SOLDIERS-412?style=flat&labelColor=000000&color=FF0000" />
