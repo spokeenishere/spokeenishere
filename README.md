@@ -12,6 +12,9 @@
 <p align="center">
   <img src="https://cdn.phototourl.com/anon/2026-12-26-cd90610a-cd86-46cc-b7a1-b440a78b579c.png" width="300">
 </p>
+<p align="center">
+  <img src="https://cdn.phototourl.com/anon/2026-12-26-a18c2b54-154d-43cb-9622-15d90cf6b39e.gif" width="300">
+</p>
 
 <p align="center">
   <img src="https://cdn.phototourl.com/anon/2026-12-26-0d670a97-b073-4dcb-b2ad-bfba47b801fb.gif" width="200">
