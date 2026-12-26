@@ -1,5 +1,6 @@
 ## 
 <img src="https://cdn.phototourl.com/anon/2026-12-26-52695398-2e08-418f-af5a-2b13af2db40c.gif" width="150">
+![NULL SOLDIERS](https://img.shields.io/badge/NULL%20SOLDIERS-412-C62828?style=flat&labelColor=151515)
 <p align="center">
   <img src="https://cdn.phototourl.com/anon/2026-12-26-cd90610a-cd86-46cc-b7a1-b440a78b579c.png" width="300">
 </p>
