@@ -4,6 +4,9 @@
   <img src="https://img.shields.io/badge/NULL_SOLDIERS-412?style=flat&labelColor=000000&color=FF0000" />
 </p>
 <p align="center">
+  <img src="https://cdn.phototourl.com/anon/2026-12-26-667456b0-e2a9-496e-9858-16d270c84a04.gif" width="300">
+</p>
+<p align="center">
   <img src="https://cdn.phototourl.com/anon/2026-12-26-cd90610a-cd86-46cc-b7a1-b440a78b579c.png" width="300">
 </p>
 
