@@ -17,6 +17,9 @@
 <p align="center">
   <img src="https://cdn.phototourl.com/anon/2026-12-26-d2a44b13-0e09-4d12-a5ee-827c5e13b90f.gif" width="200">
 </p>
+<p align="center">
+  <img src="https://cdn.phototourl.com/anon/2026-12-26-4488a541-303c-4a03-88ba-ab58de975062.gif" width="300">
+</p>
 <!--
 **spokeenishere/spokeenishere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
