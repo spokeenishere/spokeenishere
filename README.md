@@ -1,6 +1,6 @@
 ## 
 <p align="center">
-  <img src="https://cdn.phototourl.com/anon/2026-12-26-f72b1207-a041-40b6-bf72-16af2937f7a2.png" width="200">
+  <img src="https://cdn.phototourl.com/anon/2026-12-26-91ae6ee2-1a93-40c4-8891-6ee683eb0d50.gif" width="300">
 </p>
 <img src="https://cdn.phototourl.com/anon/2026-12-26-52695398-2e08-418f-af5a-2b13af2db40c.gif" width="150">
 <p align="center">
